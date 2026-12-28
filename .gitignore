@@ -18,6 +18,9 @@ logs
 .fleet
 .idea
 
+# personal notes
+.readme_fz.txt
+
 # Local env files
 .env
 .env.*
